@@ -1,65 +1,28 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=sidram07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245541249%3Fv%3D4" alt="sidram07 hero visual" />
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sidram07"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=sidram07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=sidram07&mode=dark&v=2026-11-11" width="100%" alt="Sidramappa Honnungare 's repositories as a metro map, one line per language" />
+</picture></a>
 
-<p align="center"><b>Sidramappa Honnungare </b> · Backend or systems engineer<br/><sub>Final-year CSE Student | Python Developer | AI and Machine Learning | Building Real-World Projects</sub></p>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p align="center"><a href="https://github.com/sidram07">GitHub</a></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=sidram07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=sidram07&mode=dark&v=2026-11-11" width="100%" alt="About Sidramappa Honnungare : Final-year CSE Student | Python Developer | AI and Machine Learning | Building Real-World Projects" />
+</picture>
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+<a href="https://github.com/Sidram07/interncircle-project-03"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=0&r=interncircle-project-03&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=0&r=interncircle-project-03&mode=dark&v=2026-11-11" width="49%" alt="interncircle-project-03: " /></picture></a> <a href="https://github.com/Sidram07/typing-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=1&r=typing-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=1&r=typing-game&mode=dark&v=2026-11-11" width="49%" alt="typing-game: " /></picture></a>
+<a href="https://github.com/Sidram07/Type-fast"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=2&r=Type-fast&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=2&r=Type-fast&mode=dark&v=2026-11-11" width="49%" alt="Type-fast: " /></picture></a> <a href="https://github.com/Sidram07/Titanic-EDA-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=3&r=Titanic-EDA-Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sidram07&i=3&r=Titanic-EDA-Project&mode=dark&v=2026-11-11" width="49%" alt="Titanic-EDA-Project: " /></picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=sidram07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245541249%3Fv%3D4" alt="sidram07 projects visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=sidram07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=sidram07&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, HTML, Python" />
+</picture>
 
-- [Titanic-EDA-Project](https://github.com/Sidram07/Titanic-EDA-Project) · ★ 0
-- [Financial-Analysis-Chatbot](https://github.com/Sidram07/Financial-Analysis-Chatbot) · ★ 0
-- [Sidram07](https://github.com/Sidram07/Sidram07) · ★ 0
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=sidram07&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=sidram07&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</details>
+<a href="https://github.com/sidram07">GitHub</a>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sidram07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245541249%3Fv%3D4" alt="sidram07 stack visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>3</b> public repositories, <b>0</b> stars, <b>17</b> contributions in the last year, a longest streak of <b>1</b> days and <b>0</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sidram07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245541249%3Fv%3D4" alt="sidram07 stats visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sidram07&theme=neon" alt="sidram07 contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=sidram07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245541249%3Fv%3D4" alt="sidram07 social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>Sidramappa Honnungare  · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sidram07">GitSkins</a></sub>
